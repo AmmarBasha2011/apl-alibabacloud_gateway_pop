@@ -1,0 +1,20 @@
+{
+  "name": "alibabacloud_gateway_pop",
+  "package": "alibabacloud-gateway-pop",
+  "version": "1.0.0",
+  "title": "مكتبة alibabacloud_gateway_pop للغة APL",
+  "description": "مكتبة alibabacloud_gateway_pop للغة APL. كلمات عربية للغة APL تلف حزمة alibabacloud_gateway_pop.",
+  "entry": "alibabacloud_gateway_pop_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "alibabacloud-gateway-pop"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "alibabacloud_gateway_pop"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-alibabacloud_gateway_pop"
+}
